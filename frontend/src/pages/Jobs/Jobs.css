@@ -1,0 +1,98 @@
+.jobs-page {
+  width: 100%;
+}
+
+.jobs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 34px;
+}
+
+.jobs-badge {
+  color: #22d3ee;
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  margin: 0 0 10px;
+}
+
+.jobs-header h1 {
+  color: white;
+  font-size: 38px;
+  margin: 0 0 10px;
+}
+
+.jobs-header p {
+  color: #94a3b8;
+  margin: 0;
+}
+
+.refresh-btn {
+  border: none;
+  background: linear-gradient(135deg, #06b6d4, #2563eb);
+  color: white;
+  padding: 13px 20px;
+  border-radius: 14px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.jobs-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.jobs-content {
+  width: 100%;
+}
+
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+  gap: 24px;
+}
+
+.loading,
+.error,
+.empty {
+  text-align: center;
+  padding: 50px;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.loading {
+  color: #38bdf8;
+}
+
+.error {
+  color: #ef4444;
+}
+
+.empty {
+  color: #94a3b8;
+}
+
+body.light .jobs-header h1 {
+  color: #0f172a;
+}
+
+body.light .jobs-header p {
+  color: #64748b;
+}
+
+@media (max-width: 1000px) {
+  .jobs-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .jobs-layout {
+    grid-template-columns: 1fr;
+  }
+}

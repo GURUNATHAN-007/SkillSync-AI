@@ -1,0 +1,72 @@
+.resume-preview-card {
+  background: white;
+  color: #0f172a;
+  border-radius: 24px;
+  padding: 36px;
+  min-height: 720px;
+  position: sticky;
+  top: 110px;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+}
+
+.preview-header {
+  border-bottom: 2px solid #0f172a;
+  padding-bottom: 18px;
+  margin-bottom: 24px;
+}
+
+.preview-header h1 {
+  margin: 0;
+  font-size: 34px;
+  color: #0f172a;
+}
+
+.preview-header h3 {
+  margin: 8px 0;
+  color: #2563eb;
+}
+
+.preview-header p {
+  margin: 0;
+  color: #475569;
+  font-size: 14px;
+}
+
+.resume-preview-card section {
+  margin-bottom: 22px;
+}
+
+.resume-preview-card h2 {
+  font-size: 18px;
+  color: #0f172a;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+}
+
+.resume-preview-card p {
+  color: #334155;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.preview-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.preview-skills span {
+  background: #e0f2fe;
+  color: #0369a1;
+  padding: 7px 11px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@media (max-width: 1100px) {
+  .resume-preview-card {
+    position: static;
+  }
+}

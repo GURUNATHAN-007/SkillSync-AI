@@ -1,0 +1,74 @@
+.job-filter-card {
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 24px;
+  padding: 22px;
+  height: fit-content;
+  position: sticky;
+  top: 110px;
+}
+
+.filter-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.filter-head h2 {
+  margin: 0;
+  color: white;
+  font-size: 22px;
+}
+
+.filter-head button {
+  border: none;
+  background: rgba(34, 211, 238, 0.12);
+  color: #22d3ee;
+  padding: 8px 12px;
+  border-radius: 11px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.filter-group {
+  margin-bottom: 20px;
+}
+
+.filter-group label {
+  display: block;
+  color: #cbd5e1;
+  font-weight: 800;
+  margin-bottom: 9px;
+}
+
+.filter-group select {
+  width: 100%;
+  height: 48px;
+  background: #020617;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 14px;
+  color: white;
+  padding: 0 14px;
+  outline: none;
+}
+
+.filter-group select:focus {
+  border-color: #22d3ee;
+}
+
+body.light .job-filter-card {
+  background: white;
+  border-color: #dbe3ee;
+}
+
+body.light .filter-head h2,
+body.light .filter-group label {
+  color: #0f172a;
+}
+
+body.light .filter-group select {
+  background: #f8fafc;
+  color: #0f172a;
+  border-color: #dbe3ee;
+}

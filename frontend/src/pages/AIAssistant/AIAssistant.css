@@ -1,0 +1,231 @@
+.ai-page {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 28px;
+}
+
+.ai-chat-sidebar {
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 26px;
+  padding: 22px;
+  height: calc(100vh - 140px);
+  position: sticky;
+  top: 110px;
+}
+
+.ai-sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.ai-sidebar-header h2 {
+  color: white;
+  margin: 0;
+}
+
+.ai-sidebar-header button {
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #06b6d4, #7c3aed);
+  color: white;
+  cursor: pointer;
+}
+
+.ai-history {
+  padding: 14px;
+  border-radius: 14px;
+  color: #cbd5e1;
+  font-weight: 700;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.ai-history:hover,
+.ai-history.active {
+  background: rgba(34, 211, 238, 0.13);
+  color: #22d3ee;
+}
+
+.ai-chat-area {
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 28px;
+  padding: 26px;
+  min-height: calc(100vh - 140px);
+  display: flex;
+  flex-direction: column;
+}
+
+.ai-chat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.ai-chat-header p {
+  color: #22d3ee;
+  font-weight: 900;
+  letter-spacing: 1px;
+  margin: 0 0 8px;
+}
+
+.ai-chat-header h1 {
+  color: white;
+  font-size: 34px;
+  margin: 0;
+}
+
+.ai-bot-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 22px;
+  background: rgba(34, 211, 238, 0.12);
+  color: #22d3ee;
+  display: grid;
+  place-items: center;
+  font-size: 32px;
+}
+
+.quick-prompts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.quick-prompts button {
+  border: 1px solid rgba(34, 211, 238, 0.28);
+  background: rgba(34, 211, 238, 0.08);
+  color: #67e8f9;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.chat-box {
+  flex: 1;
+  background: #020617;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  border-radius: 22px;
+  padding: 22px;
+  overflow-y: auto;
+  min-height: 420px;
+}
+
+.chat-message {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.user-message {
+  flex-direction: row-reverse;
+}
+
+.message-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: rgba(34, 211, 238, 0.12);
+  color: #22d3ee;
+  flex-shrink: 0;
+}
+
+.user-message .message-icon {
+  background: rgba(124, 58, 237, 0.15);
+  color: #a78bfa;
+}
+
+.message-bubble {
+  max-width: 70%;
+  background: #1e293b;
+  color: #e2e8f0;
+  padding: 15px 18px;
+  border-radius: 18px;
+  line-height: 1.6;
+}
+
+.user-message .message-bubble {
+  background: linear-gradient(135deg, #06b6d4, #2563eb);
+  color: white;
+}
+
+.chat-input-area {
+  display: flex;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.chat-input-area input {
+  flex: 1;
+  height: 58px;
+  background: #020617;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 18px;
+  color: white;
+  padding: 0 18px;
+  outline: none;
+  font-size: 15px;
+}
+
+.chat-input-area input:focus {
+  border-color: #22d3ee;
+}
+
+.chat-input-area button {
+  width: 58px;
+  height: 58px;
+  border: none;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #06b6d4, #2563eb);
+  color: white;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+body.light .ai-chat-sidebar,
+body.light .ai-chat-area {
+  background: white;
+  border-color: #dbe3ee;
+}
+
+body.light .ai-sidebar-header h2,
+body.light .ai-chat-header h1 {
+  color: #0f172a;
+}
+
+body.light .chat-box,
+body.light .chat-input-area input {
+  background: #f8fafc;
+  color: #0f172a;
+  border-color: #dbe3ee;
+}
+
+body.light .message-bubble {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+@media (max-width: 1000px) {
+  .ai-page {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-chat-sidebar {
+    height: auto;
+    position: static;
+  }
+
+  .message-bubble {
+    max-width: 85%;
+  }
+}

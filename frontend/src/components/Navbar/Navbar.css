@@ -1,0 +1,134 @@
+.pro-navbar {
+  height: 88px;
+  position: fixed;
+  top: 0;
+  left: 290px;
+  right: 0;
+  z-index: 90;
+  background: rgba(2, 6, 23, 0.82);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 34px;
+}
+
+.pro-search {
+  width: min(560px, 50vw);
+  height: 52px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 17px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 16px;
+  color: #94a3b8;
+}
+
+.pro-search input {
+  flex: 1;
+  background: transparent;
+  outline: none;
+  border: none;
+  color: white;
+  font-size: 15px;
+}
+
+.pro-search kbd {
+  background: rgba(148, 163, 184, 0.1);
+  color: #cbd5e1;
+  border-radius: 9px;
+  padding: 5px 9px;
+  font-size: 12px;
+}
+
+.pro-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.pro-bell {
+  position: relative;
+  color: white;
+  font-size: 21px;
+  cursor: pointer;
+}
+
+.pro-bell span {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background: #ef4444;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.pro-notifications {
+  position: absolute;
+  top: 44px;
+  right: 0;
+  width: 280px;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
+}
+
+.pro-notifications h4 {
+  margin: 0 0 12px;
+}
+
+.pro-notifications p {
+  color: #cbd5e1;
+  font-size: 14px;
+  margin: 11px 0;
+}
+
+.pro-theme {
+  border: none;
+  background: transparent;
+  color: #cbd5e1;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.pro-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pro-user > div {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #06b6d4;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-weight: 900;
+}
+
+.pro-user h4,
+.pro-user p {
+  margin: 0;
+}
+
+.pro-user h4 {
+  color: white;
+  font-size: 17px;
+}
+
+.pro-user p {
+  color: #94a3b8;
+  font-size: 13px;
+}

@@ -1,0 +1,38 @@
+.jobs-search-wrap {
+  height: 58px;
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 20px;
+  margin-bottom: 24px;
+}
+
+.jobs-search-icon {
+  color: #22d3ee;
+  font-size: 18px;
+}
+
+.jobs-search-wrap input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 16px;
+}
+
+.jobs-search-wrap input::placeholder {
+  color: #64748b;
+}
+
+body.light .jobs-search-wrap {
+  background: white;
+  border-color: #dbe3ee;
+}
+
+body.light .jobs-search-wrap input {
+  color: #0f172a;
+}
